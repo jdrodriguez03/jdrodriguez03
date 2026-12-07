@@ -23,7 +23,7 @@ I like projects where I get to do everything: set up the database, clean the dat
 
 ## Other work
 
-- [radar-decisiones](https://github.com/jdrodriguez03/radar-decisiones): a Streamlit tool for salary decisions in HR. **2nd place** in a consulting competition. It has a proper test suite and CI.
+- [radar-decisiones](https://github.com/jdrodriguez03/radar-decisiones): a Streamlit tool for salary decisions in HR. 2nd place in the Catch Consulting competition (October 2026). It has a proper test suite and CI.
 - [pronostico-amoblamiento-colombia](https://github.com/jdrodriguez03/pronostico-amoblamiento-colombia): forecasting furniture retail sales in Colombia with DANE data. The hard part was making sure the model only used numbers that had actually been published on each date, which is the same look-ahead problem you have in trading. Ridge, Lasso and KNN, evaluated once on a test period I didn't touch before.
 
 I code with AI assistants by my side, not in my place, and the commits say when they helped.
