@@ -1,4 +1,4 @@
-# Julian David Rodriguez Ramirez
+# Julián David Rodríguez Ramírez
 
 Hi, I'm Julian. I study data science at Universidad Externado de Colombia, in Bogotá (GPA 4.3/5.0), and I'm heading into quantitative finance.
 
